@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 30" width="880" height="30" role="img" aria-label="01 // ABOUT &amp; PHILOSOPHY">
+  <line x1="2" y1="15.5" x2="26" y2="15.5" stroke="#B0512E" stroke-width="1.5"/>
+  <text x="36" y="19" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.5" font-weight="600" letter-spacing="0.12em" fill="#B0512E">01 // ABOUT &amp; PHILOSOPHY</text>
+  <line x1="228" y1="15.5" x2="678" y2="15.5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="878" y="19" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.8" letter-spacing="0.08em" fill="#71717A">LAGOS · AVAILABLE WORLDWIDE</text>
+</svg>

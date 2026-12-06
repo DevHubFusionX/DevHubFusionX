@@ -1,51 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 150" width="432" height="150" role="img" aria-label="Zuwa — Fintech &amp; Escrow">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 158" width="432" height="158" role="img" aria-label="Zuwa — Fintech &amp; Escrow">
   <defs>
-    <radialGradient id="pglow-zuwa-dark" cx="92%" cy="8%" r="55%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    <radialGradient id="pglow-zuwa-dark" cx="92%" cy="10%" r="55%">
+      <stop offset="0%" stop-color="#0B5E42" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B5E42" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="pclip-zuwa-dark">
-      <rect x="1" y="1" width="430" height="148" rx="12"/>
+      <rect x="1" y="1" width="430" height="156" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#pclip-zuwa-dark)">
-    <rect x="1" y="1" width="430" height="148" rx="12" fill="#141418"/>
-    <rect x="1" y="1" width="430" height="148" fill="url(#pglow-zuwa-dark)"/>
+    <rect x="1" y="1" width="430" height="156" rx="14" fill="#161619"/>
+    <rect x="1" y="1" width="430" height="156" fill="url(#pglow-zuwa-dark)"/>
 
-    <circle cx="24" cy="24" r="3.5" fill="#10B981"/>
-    <text x="34" y="27.5" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" font-weight="600" letter-spacing="0.08em" fill="#71717A">FINTECH &amp; ESCROW</text>
+    <!-- Monogram + Name -->
+    <rect x="20" y="18" width="30" height="30" rx="8" fill="#F4F4F2"/>
+    <text x="35" y="37.5" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="13" font-weight="800" fill="#111113">Z</text>
 
-    <g transform="translate(304, 15)">
-      <rect width="88" height="18" rx="9" fill="#271F10" stroke="#493817" stroke-width="1"/>
-      <circle cx="9" cy="9" r="2.5" fill="#F59E0B"/>
-      <text x="16" y="12.2" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="8.8" font-weight="600" letter-spacing="0.05em" fill="#F59E0B">PRE-LAUNCH</text>
+    <text x="60" y="32" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="15.5" font-weight="700" letter-spacing="-0.02em" fill="#F4F4F2">Zuwa <tspan font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10.2" font-weight="400" fill="#74747E">· zuwauy.vercel.app</tspan></text>
+    <text x="60" y="46" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9" letter-spacing="0.08em" fill="#74747E">FINTECH &amp; ESCROW</text>
+
+    <!-- Status + Arrow -->
+    <g transform="translate(304, 18)">
+      <rect width="88" height="18" rx="9" fill="#261813" stroke="#4D2B1F" stroke-width="1"/>
+      <circle cx="9" cy="9" r="2.5" fill="#D9724E"/>
+      <text x="16" y="12.2" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="8.6" font-weight="600" letter-spacing="0.04em" fill="#D9724E">PRE-LAUNCH</text>
     </g>
+    <path d="M402 31L410 23M410 23H404M410 23V29" fill="none" stroke="#74747E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
 
-    <path d="M402 28L410 20M410 20H404M410 20V26" fill="none" stroke="#71717A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Summary -->
+    <text x="20" y="76" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="12" fill="#A8A8B0">Nigerian money app launch site for instant bill payments,</text>
+    <text x="20" y="93" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="12" fill="#A8A8B0">personal wallet tracking &amp; escrow-protected shopping.</text>
 
-    <text x="20" y="56" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="18" font-weight="700" letter-spacing="-0.02em" fill="#F4F4F6">Zuwa <tspan font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="400" fill="#71717A">· zuwauy.vercel.app</tspan></text>
-
-    <text x="20" y="79" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="12" fill="#A1A1AA">Nigerian fintech launch platform for instant bill payments,</text>
-    <text x="20" y="96" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="12" fill="#A1A1AA">personal wallet tracking &amp; escrow-protected marketplace.</text>
-
-    <g transform="translate(20, 115)">
-      <rect width="104" height="20" rx="5" fill="#19191F" stroke="#1E1E26" stroke-width="1"/>
-      <text x="52.0" y="13.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">UI/UX + Build</text>
+    <!-- Bottom divider + tags + mini stat -->
+    <line x1="20" y1="110" x2="412" y2="110" stroke="#1F1F26" stroke-width="1"/>
+    <g transform="translate(20, 122)">
+      <rect width="48" height="20" rx="5" fill="#202026" stroke="#1F1F26" stroke-width="1"/>
+      <text x="24.0" y="13.4" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.2" fill="#74747E">React</text>
     </g>
-    <g transform="translate(130, 115)">
-      <rect width="51" height="20" rx="5" fill="#19191F" stroke="#1E1E26" stroke-width="1"/>
-      <text x="25.5" y="13.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">React</text>
+    <g transform="translate(74, 122)">
+      <rect width="87" height="20" rx="5" fill="#202026" stroke="#1F1F26" stroke-width="1"/>
+      <text x="43.5" y="13.4" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.2" fill="#74747E">UI Previews</text>
     </g>
-    <g transform="translate(187, 115)">
-      <rect width="91" height="20" rx="5" fill="#19191F" stroke="#1E1E26" stroke-width="1"/>
-      <text x="45.5" y="13.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">UI Previews</text>
+    <g transform="translate(167, 122)">
+      <rect width="61" height="20" rx="5" fill="#202026" stroke="#1F1F26" stroke-width="1"/>
+      <text x="30.5" y="13.4" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.2" fill="#74747E">Fintech</text>
     </g>
-    <g transform="translate(284, 115)">
-      <rect width="65" height="20" rx="5" fill="#19191F" stroke="#1E1E26" stroke-width="1"/>
-      <text x="32.5" y="13.5" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">Fintech</text>
-    </g>
+    <text x="412" y="136" text-anchor="end" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="10" font-weight="600" fill="#F4F4F2">3 layers <tspan font-weight="400" fill="#74747E">escrow</tspan></text>
   </g>
 
-  <rect x="1" y="1" width="430" height="148" rx="12" fill="none" stroke="#26262E" stroke-width="1"/>
+  <rect x="1" y="1" width="430" height="156" rx="14" fill="none" stroke="#27272E" stroke-width="1"/>
 </svg>

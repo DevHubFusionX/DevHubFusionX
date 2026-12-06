@@ -9,7 +9,19 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg" /><img alt="02 // Selected Shipped Work" src="./assets/sec-work-light.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-about-dark.svg" /><img alt="01 // About & Philosophy" src="./assets/sec-about-light.svg" width="100%" /></picture>
+</p>
+
+<p align="center">
+  <a href="https://devhubfusionx.site/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" /><img alt="About Franklin Anyanwu — Facts, Why I Design, How I Work" src="./assets/about-light.svg" width="100%" /></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg" /><img alt="02 // Selected Work" src="./assets/sec-work-light.svg" width="100%" /></picture>
+</p>
+
+<p align="center">
+  <a href="https://climate.darafort.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-darafort-climate-dark.svg" /><img alt="Darafort Climate — Climate Infrastructure" src="./assets/card-darafort-climate-light.svg" width="100%" /></picture></a>
 </p>
 
 <p align="center">
@@ -21,19 +33,19 @@
 </p>
 
 <p align="right">
-  <sub>Also live: <a href="https://blynqe.online"><b>blynQe</b></a> · <a href="https://billafrique.com"><b>BillAfrique</b></a> &nbsp;·&nbsp; <a href="https://devhubfusionx.site/projects">View all case studies ↗</a></sub>
+  <sub>Also live: <a href="https://blynqe.online"><b>blynQe</b></a> · <a href="https://billafrique.com"><b>BillAfrique</b></a> &nbsp;·&nbsp; <a href="https://devhubfusionx.site/projects">Read full case studies ↗</a></sub>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg" /><img alt="03 // Tech & Design Stack" src="./assets/sec-stack-light.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg" /><img alt="03 // Capabilities, Stack & Timeline" src="./assets/sec-stack-light.svg" width="100%" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" /><img alt="Interface, Backend, Design & Workflow Stack" src="./assets/stack-light.svg" width="100%" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" /><img alt="Capabilities, Tech Stack & Experience Timeline" src="./assets/stack-light.svg" width="100%" /></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img alt="Complexity is not the enemy. Confusion is. — devhubfusionx.site" src="./assets/footer-light.svg" width="100%" /></picture>
+  <a href="https://devhubfusionx.site/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><img alt="Complexity is not the enemy. Confusion is. — devhubfusionx.site" src="./assets/footer-light.svg" width="100%" /></picture></a>
 </p>
 
 </div>
