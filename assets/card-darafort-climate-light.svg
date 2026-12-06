@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 144" width="880" height="144" role="img" aria-label="Darafort Climate — Climate Infrastructure">
+  <defs>
+    <radialGradient id="featGlow-light" cx="90%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#0056B8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0056B8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="featClip-light">
+      <rect x="1" y="1" width="878" height="142" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#featClip-light)">
+    <rect x="1" y="1" width="878" height="142" rx="14" fill="#FFFFFF"/>
+    <rect x="1" y="1" width="878" height="142" fill="url(#featGlow-light)"/>
+
+    <!-- Monogram Square (mirroring CasesStack.jsx) -->
+    <rect x="24" y="20" width="32" height="32" rx="8" fill="#18181B"/>
+    <text x="40" y="40.5" text-anchor="middle" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="14" font-weight="800" fill="#FFFFFF">D</text>
+
+    <text x="68" y="34" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="16" font-weight="700" letter-spacing="-0.02em" fill="#18181B">Darafort Climate <tspan font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="400" fill="#71717A">· climate.darafort.com</tspan></text>
+    <text x="68" y="49" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" letter-spacing="0.08em" fill="#71717A">CLIMATE INFRASTRUCTURE · WEB DESIGNER &amp; DEVELOPER</text>
+
+    <!-- Status Pill + Arrow -->
+    <g transform="translate(778, 22)">
+      <rect width="56" height="20" rx="10" fill="#EDF8F2" stroke="#C5E8D5" stroke-width="1"/>
+      <circle cx="10" cy="10" r="2.6" fill="#2F8F5B"/>
+      <text x="18" y="13.2" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9" font-weight="600" fill="#2F8F5B">LIVE</text>
+    </g>
+    <path d="M848 36L856 28M856 28H850M856 28V34" fill="none" stroke="#71717A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Editorial Summary -->
+    <text x="24" y="76" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="12.6" fill="#52525A">Two-part climate platform (Technology &amp; Infrastructure) uniting off-grid solar</text>
+    <text x="24" y="93" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="12.6" fill="#52525A">refrigeration, electric transit &amp; live DaraOS hub telemetry with impact metrics.</text>
+
+    <!-- Right-side Key Metrics (mirroring CasesStack.jsx stats) -->
+    <line x1="650" y1="64" x2="650" y2="124" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="670" y="94" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="-0.03em" fill="#18181B">99%</text>
+    <text x="670" y="112" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.2" fill="#71717A">OPTIMAL TEMP</text>
+
+    <text x="772" y="94" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="-0.03em" fill="#18181B">5+</text>
+    <text x="772" y="112" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.2" fill="#71717A">INDUSTRIES</text>
+
+    <g transform="translate(24, 106)">
+      <rect width="102" height="21" rx="6" fill="#F0F0F2" stroke="#ECECE9" stroke-width="1"/>
+      <text x="51.0" y="14" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">UI/UX + Build</text>
+    </g>
+    <g transform="translate(132, 106)">
+      <rect width="50" height="21" rx="6" fill="#F0F0F2" stroke="#ECECE9" stroke-width="1"/>
+      <text x="25.0" y="14" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">React</text>
+    </g>
+    <g transform="translate(188, 106)">
+      <rect width="44" height="21" rx="6" fill="#F0F0F2" stroke="#ECECE9" stroke-width="1"/>
+      <text x="22.0" y="14" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">Vite</text>
+    </g>
+    <g transform="translate(238, 106)">
+      <rect width="95" height="21" rx="6" fill="#F0F0F2" stroke="#ECECE9" stroke-width="1"/>
+      <text x="47.5" y="14" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">Tailwind CSS</text>
+    </g>
+    <g transform="translate(339, 106)">
+      <rect width="115" height="21" rx="6" fill="#F0F0F2" stroke="#ECECE9" stroke-width="1"/>
+      <text x="57.5" y="14" text-anchor="middle" font-family='ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace' font-size="9.5" fill="#71717A">DaraOS &amp; Hub UI</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="878" height="142" rx="14" fill="none" stroke="#E4E4E7" stroke-width="1"/>
+</svg>
